@@ -14,6 +14,7 @@ Each skill is a self-contained [agent skill](https://agentskills.io/specificatio
 | [**phase-reorganizer**](https://github.com/niroblabs/phase-reorganizer) | A project's PRD/roadmap has drifted from reality and you want the phases re-bucketed: pull everything done into one pile, re-divide the rest by priority. |
 | [**ad-hunter**](https://github.com/niroblabs/ad-hunter) | You have a URL (a landing page, redirect, or "pay" link) and want to find the paid ads pointing at it and where they run — Google, Meta, TikTok, LinkedIn. Traces redirects, reads click-IDs and tracking pixels, then searches public ad-transparency libraries and pulls the creatives. |
 | [**app-design-director**](https://github.com/niroblabs/app-design-director) | You want to design, review or redesign a mobile app screen. Chooses a design mode for the app and its users, checks the current market, then builds a studio to compare old and new versions, palettes, photos, motion and screen sizes, with a prompt to continue. |
+| [**marvel-illuminati**](https://github.com/niroblabs/marvel-illuminati) | A project is in active development and you want every change watched for collateral damage: other people's modules, regressions, undone fixes, duplicate code, admin and frontend using different tables. Alerts with evidence; an optional hook keeps watch and asks before a push. |
 
 ## Install
 
